@@ -100,6 +100,4 @@ python scripts/analyze.py
 - [StarCoderBase-1B on Hugging Face](https://huggingface.co/bigcode/starcoderbase-1b)
 - Chen et al., "Evaluating Large Language Models Trained on Code" — SecRepoBench / PrimeVul methodology
 
-## License
 
-MIT
